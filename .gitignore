@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+backend/vendor/
+
+# Build / cache
+.next/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# Uploads (keep directory, ignore saved files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
